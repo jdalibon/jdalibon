@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @jdalibon
 - 👀 I’m interested in public sector performance and economics
-- 🌱 Vibe Coding with @MistralAI @ClaudeCode
+- 🌱 Coding with @MistralAI & @ClaudeCode
 - 📫 How to reach me : jodalibon@gmail.com
 - https://twitter.com/DalibonJoseph 
 - https://www.linkedin.com/in/joseph-dalibon-8ab67a175/ 

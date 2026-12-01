@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @jdalibon
-- 👀 I’m interested in data analytics and public finance
+- 👀 I’m interested in public sector performance and economics
 - 🌱 Vibe Coding with @MistralAI
 - 📫 How to reach me : jodalibon@gmail.com
 - https://twitter.com/DalibonJoseph 
